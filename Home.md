@@ -5,4 +5,7 @@ Welcome to the codeofcode- wiki!
 - workers will not be terminal based on gender race and believe or neurodeveristy
 - workers must main good work ethic
 -all devs must be credited for their work if doing projects at anytime.
-#coc 0.1/
+
+
+copyright pendragon @2020
+dragon organization
